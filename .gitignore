@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.spyproject/
+
+# Raw data too large or restricted to commit — keep locally, share via other means
+data/raw/*
+!data/raw/.gitkeep
