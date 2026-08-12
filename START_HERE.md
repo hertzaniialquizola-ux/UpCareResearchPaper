@@ -1,5 +1,26 @@
 # START HERE — UP CARe Validation Project Status
 
+## 2026-08-12 (later) — ACAG downloader + calibration literature review added
+
+Both non-blocked prep items from the section below are now started:
+
+- **`scripts/download_acag_pm25.py`** — pulls ACAG satellite PM2.5 data (the same
+  product used in the Davao paper) from the public AWS Open Data bucket
+  `satpmdata` (no AWS account needed). Has a `--discover` mode to list actual
+  bucket contents first, since the exact internal file naming couldn't be
+  confirmed without direct S3 access — run `--discover` before `--download`.
+  Needs `pip install boto3`. Not yet run against real data.
+- **`docs/low_cost_sensor_calibration_literature.md`** — review of established
+  low-cost PM2.5 sensor calibration methods (linear regression, RH-adjusted
+  multi-linear regression, site-specific correction factors, ML calibration),
+  with sourced links. Key takeaway: RH-adjusted MLR is the realistic method for
+  a 12-week timeline, and RH data will need to be secured alongside whatever
+  sensor PM2.5 data UP CARe shares — worth asking about in a follow-up if RH
+  isn't part of their default data export.
+
+Still waiting on Hizon/Lustro and STS eligibility replies — nothing above
+required their response.
+
 ## 2026-08-12 — Repo scaffolded, outreach sent
 
 **Where this stands:**

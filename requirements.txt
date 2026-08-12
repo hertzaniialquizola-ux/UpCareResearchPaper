@@ -4,3 +4,6 @@ matplotlib
 scipy
 statsmodels
 requests
+boto3
+xarray
+netCDF4
